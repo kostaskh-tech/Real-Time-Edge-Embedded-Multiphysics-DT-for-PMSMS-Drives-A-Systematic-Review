@@ -1,0 +1,89 @@
+rec_id,year,function_group,locus,validation,paradigm_class,transport,ev_condition,acc_qty,acc_value,time_cls,time_value,availability,note
+R0005,2016,FD,PC,EXP,P,,,,,,,,
+R0024,2019,HM,PC,SIM,H,road EV,synthetic drive cycle (sim),,,,,,average speed of the cycle used as input
+R0028,2020,MI,NR,SIM,P,,,,,,,,
+R0068,2021,MI,NR,EXP,P,,,,,,,,
+R0075,2022,VS,PC,DATA,D,,,temp,"RMSE 0.0622, R2 0.9955 (stator winding)",,,public,Kaggle data set
+R0076,2022,VS,NR,DATA,D,road EV,,,,,,public,Paderborn data set; only relative improvement (7 % on average)
+R0081,2022,MI,PC,EXP,P,road EV,,,,,,,
+R0086,2022,VS,NR,SIM,P,,,,,,,,
+R0089,2022,FD,PC,EXP,H,,,class,98.2 %,,,request,coal-mine conveyor
+R0102,2022,VS,PC,SIM,P,road EV,WLTP class 3 (sim),signal,error transient 0.24 to -0.16,,,,
+R0109,2023,PE,PC,EXP,H,,,signal,torque RMSE 0.0166 Nm,pc,inference 170 s vs FEM 2286 s,request,
+R0114,2023,VS,NR,EXP,D,rail,,,,,,,high-speed train traction
+R0118,2023,VS,NR,EXP,P,,,signal,wind-speed MAE 0.26-0.57 m/s,,,,wind turbine
+R0123,2023,VS,NR,EXP,P,road EV,WLTP (exp),temp,"initial LPTN: mean 7.26 K, max 18.38 K (before calibration)",,,,
+R0124,2023,CO,PC,EXP,P,road EV,,,,,,,
+R0129,2023,FD,NR,EXP,D,,,,,,,,
+R0133,2023,CO,EMB,EXP,P,,,,,,,,torque error shown in a figure only
+R0134,2023,MI,CLOUD,EXP,P,,,param,"L: MAPE 0.51 %, max 2.75 %",,,,
+R0142,2023,PE,NR,SIM,P,road EV,,,,pc,ROM 1 s vs ANSYS 5-10 min,,error described as close to 0
+R0169,2024,VS,NR,EXP,P,road EV,,temp,within +-5 C,,,,automotive-grade motor; heating cycles
+R0170,2024,FD,RTS,HIL,D,,speed and load profile (HIL),,,,,,
+R0171,2024,HM,NR,SIM,H,,,signal,RMSE 0.0735 (normalised),,,,
+R0178,2024,MI,RTS,HIL,P,,,,,,,,generating unit
+R0179,2024,HM,CLOUD,SIM,D,road EV,"FTP75, US06, WLTP, NEDC (sim)",,,,,public,Kaggle data set
+R0181,2024,MI,PC,EXP,P,,,param,"R 7.8 %, L 3.57 %, psi 2.8 %",,,,
+R0182,2024,PE,PC,EXP,P,road EV,"load profiles, efficiency over a vehicle drive cycle (exp)",,,,,,
+R0183,2024,HM,NR,EXP,P,,,,,,,,only relative improvement (37 %)
+R0185,2024,CO,EMB,EXP,P,,,,,,,,
+R0190,2024,FD,NR,SIM,P,,,,,,,,
+R0195,2024,VS,NR,EXP,D,,,signal,vibration MAE 0.0079-0.0117 (normalised),,,,
+R0201,2024,MI,PC,EXP,H,road EV,,signal,"back-EMF 0.053 %, RMS current 0.087 %",,,,six-phase machine
+R0209,2024,HM,PC,EXP,P,,,,,,,,
+R0213,2024,HM,RTS,EXP,P,aircraft,,,,,,,eVTOL; runs at 20 kHz on OPAL-RT (no execution time)
+R0215,2024,MI,NR,EXP,D,road EV,,signal,"accuracy 96.7 %, RMSE 0.033",,,,
+R0229,2025,FD,NR,EXP,D,,,signal,"RMSE 0.0057, R2 0.9906",pc,inference 0.42 ms (RTX 4060 GPU),request,generator
+R0231,2025,FD,RTS,EXP,P,rail,,,,,,,urban rail
+R0233,2025,FD,EDGE,EXP,D,road EV,,class,up to 99.94 %,,,,
+R0253,2025,VS,EMB,EXP,H,road EV,,temp,max 2.5 C at an unseen working point,target,256.4 us (STM32 evaluation board),,
+R0256,2025,HM,PC,SIM,P,,,,,,,,screw press
+R0261,2025,HM,NR,EXP,H,aircraft,,signal,current MAE 1.86 A,,,,
+R0270,2025,CO,RTS,HIL,P,,,,,,,,robot joints
+R0273,2025,FD,NR,EXP,D,,,class,"accuracy 98.44 %, F1 0.9885",,,,
+R0277,2025,PE,PC,EXP,H,,,signal,"torque RMSE < 0.026 Nm, fields < 3 %",,,,
+R0280,2025,MI,NR,SIM,P,,,,,,,,
+R0292,2025,FD,PC,EXP,H,,,,,pc,inference 0.48 ms,,generator
+R0298,2025,FD,NR,DATA,H,road EV,,class,96.99 % (temperature residual 12.1 C),,,public,Kaggle data set
+R0299,2025,MI,RTS,EXP,H,road EV,,signal,validation RMSE 0.04,target,average execution cycle 8 ms (Speedgoat),request,
+R0306,2025,FD,PC,DATA,H,,,class,94.58 %,,,public,public data sets
+R0309,2025,FD,CLOUD,EXP,D,,,class,98.91 %,pc,inference 0.39 s (CNN) and more,,
+R0321,2025,FD,PC,SIM,P,,,class,no false detection above 17 dB SNR,pc,< 0.92 ms per sample (Core i7),,
+R0322,2025,HM,NR,EXP,D,,,signal,RMS error 0.65 V,,,,robots
+R0326,2025,FD,NR,EXP,H,,,class,83 %,,,,
+R0327,2025,FD,PC,EXP,H,,,param,psi_m max 0.40 %,pc,20-35 ms per estimate,,
+R0339,2025,HM,NR,EXP,P,,,signal,"RMSE 1.95e-5, R2 0.999",,,restricted,
+R0340,2025,CO,EDGE,EXP,D,,,signal,synchronisation error 0.1 deg,,,,
+R0364,2026,FD,NR,SIM,D,,,,,,,request,
+R0365,2026,MI,NR,SIM,P,,,,,,,,
+R0371,2026,CO,NR,SIM,H,road EV,Motor-CAD drive-cycle data (sim),temp,derating held 150.3 +- 0.8 C,pc,0.0010 ms per step,,
+R0372,2026,MI,NR,SIM,P,,,,,,,,
+R0375,2026,VS,EMB,EXP,H,,stochastic stop-and-go drive cycle (exp),temp,"RMSE 0.92 C (winding), 1.60 C (magnet)",,,article,
+R0380,2026,FD,PC,DATA,D,,,class,99.8 %,,,,
+R0384,2026,MI,PC,EXP,P,,,signal,current RMSE -48.65 % after updating,,,request,
+R0391,2026,HM,PC,FIELD,P,,,signal,speed RMSE 0.1314 rad/s (7.72 %),,,,wind
+R0409,2026,HM,PC,EXP,H,,,temp,accuracy > 98 %,,,request,
+R0410,2026,CO,RTS,HIL,D,,,signal,speed overshoot 0.083 %,,,,HIL with 0.1 ms control cycle
+R0411,2026,FD,PC,DATA,H,,,signal,sim-vs-measured current RMSE 0.126-0.147,,,article,
+R0419,2026,MI,PC,SIM,P,,,signal,position error 0.059-1.231 mm,,,,
+R0426,2026,HM,RTS,EXP,P,,,signal,"current MSE 1.2 % (id), 0.03 % (iq)",,,,wind
+R0429,2026,HM,EMB,EXP,P,UAV,propeller load profile (exp),signal,"current RMSE < 2-3 % rated, speed < 0.5 %",target,STM32H743 at 40 kHz PWM; IoT latency < 50 ms,public,Zenodo code and data
+R0433,2026,MI,EMB,EXP,D,,,param,"R < 1 %, L < 0.8 %",,,request,"LabVIEW real-time board, time not quantified"
+R0434,2026,VS,PC,EXP,P,road EV,WLTP (exp),temp,errors tabulated for the WLTP cycle,,,,
+R0437,2026,MI,EMB,SIM,H,,,signal,normalised MSE 1e-3 to 1e-2,target,2.086 ms per prediction (STM32F746),request,
+R0442,2026,VS,NR,EXP,P,,,signal,reconstruction accuracy 93.5 %,,,request,
+R0446,2026,FD,PC,EXP,P,,,signal,phase-current error 15 %,,,request,
+R0450,2026,VS,EDGE,DATA,H,rail,Paderborn drive profiles (data),temp,"RMSE 0.95 C, max < 5 C",target,0.068 ms (Raspberry Pi 3),public,Paderborn data set
+R0454,2026,VS,PC,EXP,P,road EV,WLTC class 3 (exp),signal,speed MAE 1.5 rpm (0.41 %),,,,same study as R0455
+R0455,2026,VS,PC,EXP,P,road EV,WLTC class 3 (exp),signal,speed MAE 1.5 rpm (0.41 %),,,,second report of R0454
+R0471,2026,FD,PC,SIM,H,,,class,98.08 %,,,,detection latency 10-20 ms
+R0472,2026,VS,NR,SIM,P,,Bezier load profile (sim),signal,load-torque RMS 0.045-0.11 Nm,,,article,
+R0474,2026,PE,EDGE,EXP,H,road EV,multi-condition load profile (exp),temp,max < 5 C; torque and loss within 4 %,target,coupled solution 0.32 s (Raspberry Pi),,
+R0476,2026,MI,EMB,EXP,P,,,param,"R 5.47 %, L 4.05 %, psi 2.46 %",,,request,
+R0477,2026,MI,RTS,EXP,H,,,signal,R2 > 0.99,,,,"50 us feasibility stated, not measured"
+R0486,2026,CO,PC,SIM,H,,,,,pc,38 ms per optimisation cycle,,
+R0489,2026,VS,NR,SIM,H,,,temp,reconstruction error 3-6 %,,,,
+R0503,2026,PE,CLOUD,FIELD,D,road EV,NEDC and other load profiles (field),signal,prediction accuracy tabulated,,,,
+R0511,2026,VS,NR,EXP,P,,,temp,about 1.1 C on the test bench,,,,
+R0512,2026,VS,NR,DATA,D,road EV,,temp,"RMSE 5.03, MAE 2.11",,,public,benchmark data set
+SF-FW039,2026,PE,EDGE,EXP,H,road EV,,temp,"torque 2.1 %, temperature 2 C",target,< 200 us (edge model),restricted,

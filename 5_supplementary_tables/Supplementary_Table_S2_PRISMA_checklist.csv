@@ -1,0 +1,38 @@
+item,topic,where_reported
+1,Title: identify the report as a systematic review,Title
+2,Abstract,"Abstract (objectives, sources, number of studies, main results)"
+3,Rationale,"Sec. 1, Table 1 (comparison with existing reviews)"
+4,Objectives,"Sec. 2, RQ1–RQ4"
+5,Eligibility criteria,"Sec. 2.2 (I1–I4, E1–E4)"
+6,Information sources and dates,"Sec. 2.1; Appendix A (IEEE Xplore, Scopus, 27 Oct. 2026; citation searching)"
+7,"Search strategy (full strings, filters)",Appendix A
+8,"Selection process (reviewers, independence, tools)","Sec. 2.3 (first reviewer; independent second reviewer on 20\,% of the titles and abstracts and 12\,% of the full texts, \kappa=0.70 and 0.81)"
+9,Data collection process,Sec. 2.3 (two extraction passes; values checked against the full text)
+10a,Data items: outcomes,"Sec. 2.3 (accuracy metrics, execution times, validation level)"
+10b,Data items: other variables,"Sec. 2.3 (domains, function, paradigm, locus, platform, transport application, drive cycles, data/code availability)"
+11,Study risk-of-bias assessment,"Sec. 2.4 (reporting-quality appraisal Q1–Q4; not a validated risk-of-bias tool, see Sec. 2.5)"
+12,Effect measures,Sec. 5 (accuracy metrics as reported by each study; no common effect measure)
+13a,Synthesis: eligibility for each synthesis,Sec. 5 (studies reporting the quantity concerned)
+13b,Synthesis: data preparation,Sec. 5 (values tabulated as reported; no conversion between metrics)
+13c,Synthesis: tabulation and display,"Tables 3–6, Figs. 3–4"
+13d,Synthesis methods,"Sec. 5 (grouping by quantity, paradigm and platform; no meta-analysis because of heterogeneous machines and metrics)"
+13e,Heterogeneity,Sec. 5 (discussed qualitatively)
+13f,Sensitivity analyses,n.a. (no quantitative pooling)
+14,Reporting-bias assessment,Not assessed; Sec. 2.5
+15,Certainty assessment,Not assessed; Sec. 2.5
+16a,Study selection results,"Sec. 2.3, Fig. 1"
+16b,Excluded studies that seemed eligible,Sec. 2.3 (exclusion reasons); borderline decisions in the screening files of the review data
+17,Study characteristics,"Table 3, S1"
+18,Risk of bias in studies,Table 4; per-study ratings in the extraction file
+19,Results of individual studies,S1; extraction file (values and quoted sentences)
+20a–d,Results of syntheses,"Sec. 5, Tables 4–6, Fig. 4"
+21,Reporting biases,n.a. (not assessed)
+22,Certainty of evidence,n.a. (not assessed)
+23a,Discussion: interpretation,Secs. VII–VIII
+23b,Limitations of the evidence,"Secs. V, VII (G2, G5)"
+23c,Limitations of the review processes,Sec. 2.5
+23d,Implications,Sec. 8.6 (roadmap)
+24a–c,Registration and protocol,Not registered; no protocol published (Sec. 2.5)
+25,Support,Funding note on the first page
+26,Competing interests,Declaration of competing interest (to be added in the submission system)
+27,"Availability of data, code and other materials","Search exports, screening and extraction files and scripts (to be deposited in a public repository before submission)"

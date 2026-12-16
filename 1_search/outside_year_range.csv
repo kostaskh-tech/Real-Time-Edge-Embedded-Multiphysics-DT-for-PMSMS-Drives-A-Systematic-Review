@@ -1,0 +1,22 @@
+﻿source,source_id,title,year,doi
+IEEE Xplore,5607718,A nonlinear observer-based fault tolerant concept in IPMSM drive,2010,10.1109/icelmach.2010.5607718
+IEEE Xplore,,Modeling and Simulation Techniques for Permanent Magnet Motors,2027,10.1002/9781394425006.ch03
+IEEE Xplore,6940912,Virtual sensing solutions for electric drive trains,2014,10.1109/itec-ap.2014.6940912
+Scopus,2-s2.0-105046457225,Electromagnetic state prediction in large PMSGs using a physics-informed KAN surrogate model,2027,10.1016/j.epsr.2026.113913
+Scopus,2-s2.0-85015191412,PID and predictive control of electrical drives and power converters using MATLAB®/Simulink®,2014,10.1002/9781118339459
+Scopus,2-s2.0-84908469306,Sideslip angle soft-sensor based on neural network left inversion for multi-wheel independently driven electric vehicles,2014,10.1109/ijcnn.2014.6889692
+Scopus,2-s2.0-105049048310,A Digital Platform to Manage the Entire Lifecycle of an Electric Traction Motor from Cradle to End of First Life,2027,10.1007/978-3-032-28319-1_3
+Scopus,2-s2.0-70349463148,An observer-based mechanical sensor failure fault tolerant controller structure in PMSM drive,2009,10.1109/iemdc.2009.5075277
+Scopus,2-s2.0-70449107042,"Fault-tolerant actuators and drives-Structures, fault detection principles and applications",2009,10.1016/j.arcontrol.2009.08.002
+Scopus,2-s2.0-35748972381,Vector control for PMSM based on disturbance SMO,2007,
+Scopus,2-s2.0-84877607339,Towards onboard Li-ion battery state-of-health diagnosis by a virtual sensor,2012,
+Scopus,2-s2.0-84916213874,Virtual sensing solutions for electric drive trains,2014,10.1109/itec-ap.2014.6940912
+Scopus,2-s2.0-79952667668,Design of a fault-tolerant controller based on observers for a PMSM drive,2011,10.1109/tie.2010.2050756
+Scopus,2-s2.0-74349126903,Modelling and Characterisation of hysteresis phenomena in three phase power systems for diagnostic purposes,2009,10.1109/demped.2009.5292758
+Scopus,2-s2.0-33749066151,Dual estimators for position and current sensorless SRM drives based on the decomposed model,2005,10.1109/iemdc.2005.195859
+Scopus,2-s2.0-105052765664,Modelling and Simulation of a Digital Twin for a Hybrid Passenger Vessel with Energy Recovery,2027,10.1007/978-3-032-38606-9_30
+Scopus,2-s2.0-78649571835,A nonlinear observer-based fault tolerant concept in IPMSM drive,2010,10.1109/icelmach.2010.5607718
+Scopus,2-s2.0-79960918503,"Fault tolerant actuators and drives - Structures, fault detection principles and applications",2009,10.3182/20090630-4-es-2003.00211
+Scopus,2-s2.0-34447116569,Research on high gain velocity observer design and simulation of permanent magnet synchronous motor,2007,
+Scopus,2-s2.0-32844460418,A fault resilient IPM motor drive for wide speed range operation,2005,10.1111/j.1559-3584.2005.tb00383.x
+Scopus,2-s2.0-84879084106,Virtual-sensor-based maximum-likelihood voting approach for fault-tolerant control of electric vehicle powertrains,2013,10.1109/tvt.2012.2230200
